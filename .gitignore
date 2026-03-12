@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+.env
+.DS_Store
+
+# Gemini/Antigravity
+.gemini/
+brain/
+task.md
+implementation_plan.md
+walkthrough.md
